@@ -16,6 +16,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 This is probably a good upper bound length-wise!
 
 **Mentors**: Pending
+
 **Skills**: Ruby, HTTP protocols, ...
 
 (Copy the template above to start your idea)
