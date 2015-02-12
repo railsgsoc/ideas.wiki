@@ -32,6 +32,7 @@ Read the [Sam Saffron's blog post] about this for more details.
 We have already launched http://rubybench.org but need more time to polish and refine it.
 
 **Mentors:** [Sam Saffron]
+
 **Skills:** Ruby, Docker, RoR, Linux
 
 [RubyBench]: http://rubybench.org
