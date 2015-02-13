@@ -31,7 +31,7 @@ Read the [Sam Saffron's blog post] about this for more details.
 
 We have already launched http://rubybench.org but need more time to polish and refine it.
 
-**Mentors:** [Sam Saffron]
+**Mentors:** [Sam Saffron](https://github.com/SamSaffron)
 
 **Skills:** Ruby, Docker, RoR, Linux
 
@@ -40,8 +40,6 @@ We have already launched http://rubybench.org but need more time to polish and r
 [Sam Saffron's blog post]: http://samsaffron.com/archive/2013/12/11/call-to-action-long-running-ruby-benchmark
 [pypy speed center]: http://speed.pypy.org/
 [go performance dashboard]: http://goperfd.appspot.com/perf
-
-(Copy the template above to start your idea)
 
 ## Evented File System Monitoring
 
@@ -55,6 +53,6 @@ End-users could optionally configure these backends and probably AS would pick t
 
 Probably, these new backends would be gems in the Rails organization rather than live in core.
 
-**Mentors:** Xavier Noria
+**Mentors:** [Xavier Noria](https://github.com/fxn)
 
 **Skills:** Related internal workflows in Rails, native evented file system monitors ([inotify](http://en.wikipedia.org/wiki/Inotify), [FSEvents](http://en.wikipedia.org/wiki/FSEvents)) and their Ruby bindings.
