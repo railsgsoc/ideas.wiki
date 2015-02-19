@@ -56,3 +56,15 @@ Probably, these new backends would be gems in the Rails organization rather than
 **Mentors:** [Xavier Noria](https://github.com/fxn)
 
 **Skills:** Related internal workflows in Rails, native evented file system monitors ([inotify](http://en.wikipedia.org/wiki/Inotify), [FSEvents](http://en.wikipedia.org/wiki/FSEvents)) and their Ruby bindings.
+
+## Improve end-to-end system testing
+
+Currently, the default Rails stack does not provide much tools for end-to-end testing involving JavaScript. This is an important aspect of testing for almost all modern Rails applications, so we would like to ensure that we provide a good out-of-the-box experience for doing this.
+
+There are plenty of existing projects in the Ruby/Rails ecosystem that provides this functionality, such as [capybara-webkit](https://github.com/jnicklas/capybara) and [poltergist](https://github.com/teampoltergeist/poltergeist). Part of the project would involve improving the integration with these gems.
+
+The other part of the project would involve finding solutions for some of the shortcomings in the default setup (for example, transactional fixtures does not work correctly in most of these test runners, various timing issues, etc).
+
+**Mentors:** Pending
+
+**Skills:** Experience building and testing Rails apps with JavaScript, network and multi-threaded programming.
