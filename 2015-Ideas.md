@@ -75,5 +75,6 @@ Rails Cookie System could use some restructuring. Currently it's hard to read an
 
 If time is left over we can pick up some other low hanging fruit security concerns from [this RailsConf talk](http://confreaks.tv/videos/railsconf2013-rails-insecure-defaults).
 
-Mentors: Kasper Timm Hansen
-Skills: Ruby, HTTP protocols, basic cryptography and some experience with developing Rails applications.
+**Mentors:** Kasper Timm Hansen
+
+**Skills:** Ruby, HTTP protocols, basic cryptography and some experience with developing Rails applications.
