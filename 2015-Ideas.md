@@ -68,3 +68,12 @@ The other part of the project would involve finding solutions for some of the sh
 **Mentors:** Pending
 
 **Skills:** Experience building and testing Rails apps with JavaScript, network and multi-threaded programming.
+
+# Refactor Rails' Cookie Implementation
+
+Rails Cookie System could use some restructuring. Currently it's hard to read and uses a lot of inheritance. This project aims to find a simpler approach. This project should also consider upgrade paths - as we'd like users to have a seamless upgrade. The worst case scenario would be that all of an end user's cookies would be unreadable. The student picking this project must consider these things.
+
+If time is left over we can pick up some other low hanging fruit security concerns from [this RailsConf talk](http://confreaks.tv/videos/railsconf2013-rails-insecure-defaults).
+
+Mentors: Kasper Timm Hansen
+Skills: Ruby, HTTP protocols, basic cryptography and some experience with developing Rails applications.
