@@ -69,7 +69,7 @@ The other part of the project would involve finding solutions for some of the sh
 
 **Skills:** Experience building and testing Rails apps with JavaScript, network and multi-threaded programming.
 
-# Refactor Rails' Cookie Implementation and Improve Signing with Expiry and Purpose
+## Refactor Rails' Cookie Implementation and Improve Signing with Expiry and Purpose
 
 Rails' Cookie System is due for a refresh. We'd like to be able to expire cookies and give them a purpose. This way cookies won't last forever and trying to use a cookie for something it wasn't meant for will fail. Here's an example of what we'd like to move towards: https://github.com/rails/globalid/blob/master/lib/global_id/signed_global_id.rb.
 
