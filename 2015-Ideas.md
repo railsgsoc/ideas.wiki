@@ -80,3 +80,19 @@ If there's leftover time we can pick up other low hanging security concerns from
 **Mentors:** Kasper Timm Hansen
 
 **Skills:** Ruby, HTTP protocols, basic cryptography and some experience with developing Rails applications.
+
+## Improve Rails testing ecosystem
+Rails 5 cutted down a big part of the test suite matrix as we dropped some ruby versions and only support ruby 2.2. That speeded-up tests, however we can make the test suite better and faster.
+
+There are some areas to explore that could improve the speed of tests. Things like paralelize the tests, run only on portion of the test suite, related to the changes made, and overral speed improvements.
+
+The goal of the project is to make open source contributions easier, so when someone opens a Pull Requests, travis-ci would run faster, and we would know if it broke tests sooner rather than later.
+
+Example of improvements:
+- https://github.com/rails/rails/pull/16985
+- https://github.com/travis-ci/travis-ci/issues/2801
+- http://tenderlovemaking.com/2015/02/13/predicting-test-failues.html
+
+**Mentors:** Arthur Neves, Josh Kalderimis
+
+**Skills:** Ruby, Minitest, Travis-ci
