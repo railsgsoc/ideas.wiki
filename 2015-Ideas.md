@@ -84,7 +84,7 @@ If there's leftover time we can pick up other low hanging security concerns from
 ## Improve Rails testing ecosystem
 Rails 5 cutted down a big part of the test suite matrix as we dropped some ruby versions and only support ruby 2.2. That speeded-up tests, however we can make the test suite better and faster.
 
-There are some areas to explore that could improve the speed of tests. Such as parallelize the tests, run only on portion of the test suite related to the changes made, and overall speed improvements.
+There are some areas to explore that could improve the speed of tests. Such as parallelize the tests, run only portions of the test suite related to the changes made, and overall speed improvements.
 
 The goal of the project is to make open source contributions easier, so when someone opens a Pull Requests, travis-ci would run faster, and we would know if it broke tests sooner rather than later.
 
