@@ -81,12 +81,12 @@ If there's leftover time we can pick up other low hanging security concerns from
 
 **Skills:** Ruby, HTTP protocols, basic cryptography and some experience with developing Rails applications.
 
-## Improve Rails testing ecosystem
-Rails 5 cutted down a big part of the test suite matrix as we dropped some ruby versions and only support ruby 2.2. That speeded-up tests, however we can make the test suite better and faster.
+## Improve Rails Testing Ecosystem
+Rails 5 cut down a big part of our test suite matrix by only supporting Ruby 2.2. That sped-up test runs, but we can still make the suite better and faster.
 
-There are some areas to explore that could improve the speed of tests. Such as parallelize the tests, run only portions of the test suite related to the changes made, and overall speed improvements.
+In your proposal give suggestions for how to improve the test suite speed. Areas you can look into include parallelizing the tests, running only tests related to changes as well as general speed improvements.
 
-The goal of the project is to make open source contributions easier, so when someone opens a Pull Requests, travis-ci would run faster, and we would know if it broke tests sooner rather than later.
+The goal of the project is to make open source contributions easier. We want [Travis](https://travis-ci.org/) to shorten the time it takes to see if something broke in a new Pull Request.
 
 Example of improvements:
 - https://github.com/rails/rails/pull/16985
