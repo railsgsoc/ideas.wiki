@@ -7,31 +7,22 @@ You can discuss the ideas posted here or new ideas with others in our [mailing l
 
 Here's some ideas to get you started:
 
-## Long running Ruby and Rails benchmarks
+## Long Running Ruby and Rails Benchmarks
 
-We would like to have a long running Ruby and Rails set of benchmarks. For a very long time Python has had the [pypy speed center] and recently golang has added its own [go performance dashboard]
+We would like to have a long running Ruby and Rails set of benchmarks. For a very long time Python has had the [PyPy Speed Center](http://speed.pypy.org/) and recently golang has added its own [Go Performance Dashboard](http://goperfd.appspot.com/perf).
 
 Writing fast software requires data. We need to know right away when our framework or platform is getting slower or faster. This information can be fed directly to the team informing them of big wins and losses. Often small changes can lead to unexpected gains or losses.
 
-Finding out about regressions months in to the development cycle can often incur a massive cost, fixing bugs early on is cheap. Usually the longer we wait the more expensive it is to fix.
+Finding out about regressions months in to the development cycle can often incur a massive cost,
+fixing bugs early on is cheap. Usually the longer we wait the more expensive it is to fix. We have
+already launched [RubyBench.org](http://rubybench.org) but need more time to polish and refine it. 
 
-Read the [Sam Saffron's blog post] about this for more details.
-
-We have already launched http://rubybench.org but need more time to polish and refine it.
+Read [Sam Saffron's blog post](http://samsaffron.com/archive/2013/12/11/call-to-action-long-running-ruby-benchmark) and the [RubyBench community
+site](http://community.rubybench.org/t/rails-accepted-into-google-summer-of-code/44) for more details.
 
 **Mentors:** [Sam Saffron](https://github.com/SamSaffron), [Richard Schneeman](https://github.com/schneems)
 
 **Skills:** Ruby, Docker, RoR, Linux
-
-[RubyBench.org](http://rubybench.org)
-
-[RubyBench Community](http://community.rubybench.org)
-
-[Sam Saffron's blog post](http://samsaffron.com/archive/2013/12/11/call-to-action-long-running-ruby-benchmark)
-
-[pypy speed center](http://speed.pypy.org/)
-
-[go performance dashboard](http://goperfd.appspot.com/perf)
 
 ## Evented File System Monitoring
 
@@ -49,7 +40,7 @@ Probably, these new backends would be gems in the Rails organization rather than
 
 **Skills:** Related internal workflows in Rails, native evented file system monitors ([inotify](http://en.wikipedia.org/wiki/Inotify), [FSEvents](http://en.wikipedia.org/wiki/FSEvents)) and their Ruby bindings.
 
-## Improve end-to-end system testing
+## Improve End-to-End System Testing
 
 Currently, the default Rails stack does not provide much tools for end-to-end testing involving JavaScript. This is an important aspect of testing for almost all modern Rails applications, so we would like to ensure that we provide a good out-of-the-box experience for doing this.
 
