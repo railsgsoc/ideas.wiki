@@ -43,7 +43,7 @@ We have already launched http://rubybench.org but need more time to polish and r
 
 ## Evented File System Monitoring
 
-Active Support has a [file checker](https://github.com/rails/rails/blob/b03b09dc8660e26ed23a851ebda2bcbcb47d7d0a/activesupport/lib/active_support/file_update_checker.rb) that monitors files and directories via tree walk and stat calls. That's used in particular per request to monitor `autoload_paths` when `config.cache_classes` if false. 
+Active Support has a [file checker](https://github.com/rails/rails/blob/b03b09dc8660e26ed23a851ebda2bcbcb47d7d0a/activesupport/lib/active_support/file_update_checker.rb) that monitors files and directories via tree walk and stat calls. That's used in particular per request to monitor `autoload_paths` when `config.cache_classes` is false. 
 
 That file checker was an improvement over the previous autoloading strategy, which was to remove all autoloaded constants in each request. But in a medium-sized application this still has a cost that can be removed by using an evented approach.
 
