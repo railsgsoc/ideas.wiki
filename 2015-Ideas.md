@@ -35,7 +35,7 @@ We have already launched http://rubybench.org but need more time to polish and r
 
 **Skills:** Ruby, Docker, RoR, Linux
 
-[RubyBench](http://rubybench.org)
+[RubyBench.org](http://rubybench.org)
 
 [RubyBench Community](http://community.rubybench.org)
 
