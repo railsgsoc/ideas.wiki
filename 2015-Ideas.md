@@ -80,6 +80,15 @@ Example of improvements:
 
 **Skills:** Ruby, Minitest, Travis-ci
 
+## Refactor ActionController::Params
+
+Refactor ActionController::Params aka `strong params` not to inherit from Hash class.
+[Subclassing Ruby core classes can be a bad idea](http://words.steveklabnik.com/beware-subclassing-ruby-core-classes), and refactoring could help us to avoid the possible issues on ActionController.
+
+**Mentors:** Kir Shatrov,
+
+**Skills:** Ruby, experience with Hash structs
+
 ## Propose Your Own?
 
 If nothing on this list interests you, you can always propose your own. Drop an email to [mailing list](https://groups.google.com/forum/#!forum/rubyonrails-gsoc) with your idea and see if any mentors would be interested in sponsoring your project.
