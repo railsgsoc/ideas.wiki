@@ -48,7 +48,7 @@ There are plenty of existing projects in the Ruby/Rails ecosystem that provides 
 
 The other part of the project would involve finding solutions for some of the shortcomings in the default setup (for example, transactional fixtures does not work correctly in most of these test runners, various timing issues, etc).
 
-**Mentors:** Carlos Antonio da Silva
+**Mentors:** Carlos Antonio da Silva, Yves Senn
 
 **Skills:** Experience building and testing Rails apps with JavaScript, network and multi-threaded programming.
 
