@@ -98,7 +98,7 @@ This can also serve as an always turned on console idea. That is, you can execut
 
 **Mentors:** Genadi Samokovarov
 
-**Skills:** Ruby, JavaScript
+**Skills:** Ruby, JavaScript, Chrome, Safari and Firefox extension skills are a plus
 
 ## Propose Your Own?
 
