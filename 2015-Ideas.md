@@ -86,11 +86,20 @@ Web Console helps you debug Ruby on Rails applications. We can push the console 
 
 Currently, you can spawn a console in a controller or a view. We can push that to be everywhere in an application. We can also improve the JRuby integration, which currently depends on Kernel#set_trace_func. This doesn't work so well, because there can be only one trace function running at a time and another plugin can replace it. For CRuby, we can use the newly introduced Tracepoint API to avoid monkey-patching Exception.
 
-On the visual side, the console may interfere with more complex user interfaces. We can help developers by introducing browser extensions that can render the console aside from the main application view. It also can serve as an always turned on console idea. That is, you can execute code in every control frame of your application, right from your browser development tools.
+**Mentors:** Genadi Samokovarov
+
+**Skills:** Ruby, C and Java are a plus
+
+## Web Console Browser Extensions
+
+One of the problems with injecting a console in an arbitrary view is that its hard to not break developers view layouts. We can help developers by introducing browser extensions that can render the console aside from the main application view.
 
 **Mentors:** Genadi Samokovarov
 
-**Skills:** Ruby, JavaScript, C and Java are a plus
+**Skills:** Ruby, JavaScript
+
+This can also serve as an always turned on console idea. That is, you can execute code in every control frame of your application, right from your browser development tools. It can be pushed even further with providing statistics information about a request. Think [ember-inspector](https://github.com/emberjs/ember-inspector) for Ruby on Rails.
+
 
 ## Propose Your Own?
 
