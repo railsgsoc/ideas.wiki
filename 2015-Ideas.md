@@ -94,12 +94,11 @@ Currently, you can spawn a console in a controller or a view. We can push that t
 
 One of the problems with injecting a console in an arbitrary view is that its hard to not break developers view layouts. We can help developers by introducing browser extensions that can render the console aside from the main application view.
 
+This can also serve as an always turned on console idea. That is, you can execute code in every control frame of your application, right from your browser development tools. It can be pushed even further with providing statistics information about a request. Think [ember-inspector](https://github.com/emberjs/ember-inspector) for Ruby on Rails.
+
 **Mentors:** Genadi Samokovarov
 
 **Skills:** Ruby, JavaScript
-
-This can also serve as an always turned on console idea. That is, you can execute code in every control frame of your application, right from your browser development tools. It can be pushed even further with providing statistics information about a request. Think [ember-inspector](https://github.com/emberjs/ember-inspector) for Ruby on Rails.
-
 
 ## Propose Your Own?
 
