@@ -90,7 +90,7 @@ On the visual side, the console may interfere with more complex user interfaces.
 
 **Mentors:** Genadi Samokovarov
 
-**Skills:** Ruby, JS Rockstar, C and Java are a plus
+**Skills:** Ruby, JavaScript, C and Java are a plus
 
 ## Propose Your Own?
 
