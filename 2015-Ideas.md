@@ -80,6 +80,18 @@ Example of improvements:
 
 **Skills:** Ruby, Minitest, Travis-ci
 
+## Web Console Improvements
+
+Web Console helps you debug Ruby on Rails applications. We can push the console abilities further by removing some of its current limitations.
+
+Currently, you can spawn a console in a controller or a view. We can push that to be everywhere in an application. We can also improve the JRuby integration, which currently depends on Kernel#set_trace_func. This doesn't work so well, because there can be only one trace function running at a time and another plugin can replace it. For CRuby, we can use the newly introduced Tracepoint API to avoid monkey-patching Exception.
+
+On the visual side, the console may interfere with more complex user interfaces. We can help developers by introducing browser extensions that can render the console aside from the main application view. It also can serve as an always turned on console idea. That is, you can execute code in every control frame of your application, right from your browser development tools.
+
+**Mentors:** Genadi Samokovarov
+
+**Skills:** Ruby, JavaScript, C and Java are a plus
+
 ## Propose Your Own?
 
 If nothing on this list interests you, you can always propose your own. Drop an email to [mailing list](https://groups.google.com/forum/#!forum/rubyonrails-gsoc) with your idea and see if any mentors would be interested in sponsoring your project.
