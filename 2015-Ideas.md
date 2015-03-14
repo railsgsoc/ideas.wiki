@@ -100,6 +100,41 @@ This can also serve as an always turned on console idea. That is, you can execut
 
 **Skills:** Ruby, JavaScript, Chrome, Safari and Firefox extension skills are a plus
 
+## Improve Performance of the Rails Asset Pipeline
+
+We would like to boost the speed of our asset compilation process. We want to specifically improve
+the compilation and minification of files:
+
+* Improving SASS compilation times: We'd like to explore options like
+ [libsass](https://github.com/sass/libsass)/[ruby-libsass](https://github.com/sass/ruby-libsass)
+ (and any others proposed by you!) to see how we can improve the asset generation.
+* Optimizing [Uglifier](uglifier): Benchmarks have shown that this can be up to 6x slower than
+  directly calling [UglifyJS](uglify). Even if we can't match UglifyJS speed, we'd like to be as
+  close to it as possible.
+* The CoffeeScript compilation process can also use some profiling and optimization if we have the time.
+
+[uglifier]: https://github.com/lautis/uglifier     
+[uglify]: https://github.com/mishoo/UglifyJS
+
+**Mentors**: [Rafael França](https://github.com/rafaelfranca), [Josh Peek](https://github.com/josh)    
+**Skills**: Ruby, Rails and the Asset Pipeline, familiarity with Javascript in Node.js.
+
+## Add Source Maps Support to the Rails Asset Pipeline
+
+Source maps allow developers to read and debug their code after it's been through a
+compilation/minification process.
+
+We want to see how meaningful the impact of having these maps really
+is. If you want to check a Rails site using this feature today please visit
+[Discourse](https://meta.discourse.org/) (the Discourse team has expressed the limited usefulness of
+this feature in practice, so before we begin this project we'd like to get
+a good picture of what we can/can't achieve during the summer). 
+
+If we find source maps to be useful for developers we'd like to integrate them into Rails.
+
+**Mentors**: [Rafael França](https://github.com/rafaelfranca), [Josh Peek](https://github.com/josh)    
+**Skills**: Ruby, Rails and the Asset Pipeline, good understanding of Javascript.
+
 ## Propose Your Own?
 
 If nothing on this list interests you, you can always propose your own. Drop an email to [mailing list](https://groups.google.com/forum/#!forum/rubyonrails-gsoc) with your idea and see if any mentors would be interested in sponsoring your project.
