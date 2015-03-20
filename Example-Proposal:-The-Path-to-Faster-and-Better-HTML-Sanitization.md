@@ -1,5 +1,3 @@
-# The Path to Faster and Better HTML Sanitization
-
 ### Synopsis
 I will improve the HTML sanitization in Ruby on Rails by doing two things:
 1. Exchange the existing implementation with an approach that is both safer and faster.
