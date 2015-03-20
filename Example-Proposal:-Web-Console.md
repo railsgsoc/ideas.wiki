@@ -28,8 +28,8 @@ me to bet on any lower-level design goals.
 
 I would begin with a two weeks of research and will look up into the current
 available projects (rack-webconsole and rails-web-console). I would also like
-to get familiar with projects outside of the Ruby world, like the (Werkzeug
-debugger)[http://werkzeug.pocoo.org/docs/debug/] as it's functionality seems
+to get familiar with projects outside of the Ruby world, like the [Werkzeug
+debugger](http://werkzeug.pocoo.org/docs/debug/) as it's functionality seems
 close to something that I want to implement. I may not have a solid
 understanding of the actual task, so that may not be what _we_ really want. In
 the next two to four weeks I would like to have something to show, no matter
@@ -44,17 +44,17 @@ It will ease the debugging tremendously.
 
 ## Please describe any previous Open Source development experience
 
-I have been hanging around the (Backbone)[http://backbonejs.org/] development
+I have been hanging around the [Backbone](http://backbonejs.org/) development
 and have been contributing back to it for the last year. I have added a couple
 of new features, cleaned up some methods, fixed a couple of bugs and refactored
 and introduced new tests for the project. I also have some one-off
-contributions to projects like (Underscore)[http://underscorejs.org/],
-(Underscore Contrib)[https://github.com/documentcloud/underscore-contrib],
-(Turbolinks)[https://github.com/rails/turbolinks] and
-(Puppet)[https://github.com/puppetlabs/puppet], among others.
+contributions to projects like [Underscore](http://underscorejs.org/),
+[Underscore Contrib](https://github.com/documentcloud/underscore-contrib),
+[Turbolinks](https://github.com/rails/turbolinks) and
+[Puppet](https://github.com/puppetlabs/puppet), among others.
 
 I have also started a few Open Source projects by myself, which you can see at
-my (github profile)[https://github.com/gsamokovarov/]. Here is a short list of
+my [github profile](https://github.com/gsamokovarov/). Here is a short list of
 some of them:
 
 - Simple Machine (Simple state machine for Node and the Browser)
@@ -100,7 +100,7 @@ Sofia, Bulgaria
 
 ## What timezone will you be working in and what hours do you plan to work?
 
-I'm at (EET)[http://en.wikipedia.org/wiki/Eastern_European_Time], which is UTC+02:00.
+I'm at [EET](http://en.wikipedia.org/wiki/Eastern_European_Time), which is UTC+02:00.
 
 ## Do you have any commitments for the summer? (holidays/work/summer courses)
 
