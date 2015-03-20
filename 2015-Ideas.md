@@ -88,7 +88,7 @@ Web Console helps you debug Ruby on Rails applications. We can push the console 
 
 Currently, you can spawn a console in a controller or a view. We can push that to be everywhere in an application. We can also improve the JRuby integration, which currently depends on Kernel#set_trace_func. This doesn't work so well, because there can be only one trace function running at a time and another plugin can replace it. For CRuby, we can use the newly introduced Tracepoint API to avoid monkey-patching Exception.
 
-**Mentors:** Genadi Samokovarov
+**Mentors:** Genadi Samokovarov, [Guillermo Iguaran](https://github.com/guilleiguaran)
 
 **Skills:** Ruby, C and Java are a plus
 
@@ -118,7 +118,7 @@ the compilation and minification of files:
 [uglifier]: https://github.com/lautis/uglifier     
 [uglify]: https://github.com/mishoo/UglifyJS
 
-**Mentors**: [Rafael França](https://github.com/rafaelfranca), [Josh Peek](https://github.com/josh)    
+**Mentors**: [Rafael França](https://github.com/rafaelfranca), [Josh Peek](https://github.com/josh), [Guillermo Iguaran](https://github.com/guilleiguaran)    
 **Skills**: Ruby, Rails and the Asset Pipeline, familiarity with Javascript in Node.js.
 
 ## Add Source Maps Support to the Rails Asset Pipeline
