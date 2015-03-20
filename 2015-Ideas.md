@@ -56,7 +56,9 @@ The other part of the project would involve finding solutions for some of the sh
 
 Rails' Cookie System is due for a refresh. We'd like to be able to expire cookies and give them a purpose. This way cookies won't last forever and trying to use a cookie for something it wasn't meant for will fail. Here's an example of what we'd like to move towards: https://github.com/rails/globalid/blob/master/lib/global_id/signed_global_id.rb.
 
-To better be able to make this integration we need to refactor the cookie internals. Give a rough suggestion of how to do this by identifying the current approach's problems and suggestions of how to move forward. The chosen student should also consider upgrade paths. We don't want users to upgrade their applications and find their cookies are unreadable. There's already an example of a legacy cookie format integration in the code.
+To better be able to make this integration we need to refactor the cookie internals. Currently it's tough to change the internal cookie format because it's homegrown. It would be great to delegate this problem to the security community by switching to JSON Web Tokens (JWTs) instead. See the [Tokie lib](https://github.com/kaspth/tokie) for inspiration.
+
+Additionally give a rough suggestion of how to make this integration by identifying the current approach's problems and suggestions of how to move forward. The chosen student should also consider upgrade paths. We don't want users to upgrade their applications and find their cookies are unreadable - this is another area where JWTs shine. There's already an example of a legacy cookie format integration in the code.
 
 If there's leftover time we can pick up other low hanging security concerns from [this RailsConf talk](http://confreaks.tv/videos/railsconf2013-rails-insecure-defaults).
 
