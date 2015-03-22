@@ -5,6 +5,8 @@ This page hosts the ideas for Google Summer of Code 2015! Add your ideas here, i
 
 You can discuss the ideas posted here or new ideas with others in our [mailing list](https://groups.google.com/forum/#!forum/rubyonrails-gsoc)
 
+Please apply on [Melange](https://www.google-melange.com/gsoc/homepage/google/gsoc2015) with our [application template](https://github.com/railsgsoc/ideas/wiki/Ruby-on-Rails-Application-Template).
+
 Here's some ideas to get you started:
 
 ## Long Running Ruby and Rails Benchmarks
