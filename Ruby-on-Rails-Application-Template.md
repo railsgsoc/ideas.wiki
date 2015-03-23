@@ -74,7 +74,7 @@ Applications must be made in text format - you may use GitHub flavored Markdown.
 
 {Your response}
 
-### Have you applied for any other 2014 Summer of Code projects? If yes, which ones?
+### Have you applied for any other 2015 Summer of Code projects? If yes, which ones?
 
 {Your response}
 
