@@ -18,6 +18,20 @@ Another idea we can work on is debugging API requests with Web Console. We alrea
 
 **Skills:** Ruby, JavaScript, UX
 
+## Eager Load Action View Templates
+
+Currently Rails always lazily compiles your views, so if you have erb or html templates, those don't get turned to Ruby until a request comes in.
+
+When a request comes in, we look for a template to be rendered and then we look to see whether or not a template has been turned into Ruby. If a template isn't compiled, we compile it on the spot. If it is, we cache it and get it from the cache on subsequent requests.
+
+For this to work, though, we have to lock on threaded web servers, like Puma, because it may lead to a race condition. This is also a problem for forking servers, like Unicorn, because we're wasting memory. 
+
+We would want to be able to compile the templates in advance, so we don't have to lock the threaded servers on every request. This will also reduce the memory usage on forking servers.
+
+**Mentors:** Aaron Patterson
+
+**Skills:** Ruby, Rack
+
 ## Propose Your Own?
 
 If nothing on this list interests you, you can always propose your own. Drop an email to [mailing list](https://groups.google.com/forum/#!forum/rubyonrails-gsoc) with your idea and see if any mentors would be interested in sponsoring your project.
