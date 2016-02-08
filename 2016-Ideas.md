@@ -15,6 +15,7 @@ Remember the first time you saw the console and you hit the **TAB** key to trigg
 Another idea we can work on is debugging API requests with Web Console. We already can spawn a console anywhere in our Rails application by calling the `console` method. Can we use the browser extensions to display this console for API requests? How would the UI work?
 
 **Mentors:** Genadi Samokovarov
+
 **Skills:** Ruby, JavaScript, UX
 
 ## Propose Your Own?
