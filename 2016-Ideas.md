@@ -67,7 +67,7 @@ already launched [RubyBench.org](http://rubybench.org) but need more time to pol
 Read [Sam Saffron's blog post](http://samsaffron.com/archive/2013/12/11/call-to-action-long-running-ruby-benchmark) and the [RubyBench community
 site](http://community.rubybench.org/t/rails-accepted-into-google-summer-of-code/44) for more details.
 
-**Mentors:** Jon Moss
+**Mentors:** Guo Xiang Tan, Jon Moss, Prathamesh Sonpatki
 
 **Skills:** Ruby, Docker, RoR, Linux
 
