@@ -64,10 +64,16 @@ Finding out about regressions months in to the development cycle can often incur
 fixing bugs early on is cheap. Usually the longer we wait the more expensive it is to fix. We have
 already launched [RubyBench.org](http://rubybench.org) but need more time to polish and refine it. 
 
-Read [Sam Saffron's blog post](http://samsaffron.com/archive/2013/12/11/call-to-action-long-running-ruby-benchmark) and the [RubyBench community
-site](http://community.rubybench.org/t/rails-accepted-into-google-summer-of-code/44) for more details.
+Read [Sam Saffron's blog post](http://samsaffron.com/archive/2013/12/11/call-to-action-long-running-ruby-benchmark) and vist [RubyBench community
+site](http://community.rubybench.org) for previous discussions.
 
-**Mentors:** Guo Xiang Tan, Jon Moss, Prathamesh Sonpatki
+### Top level goals
+1. Allow certain members to run "git bisect" like operation for a custom benchmark script
+1. Automatically detect performance regressions in our rails benchmarks and report back to the rails team
+1. Work on improving micro and macro Rails benchmarks 
+1. Improve RubyBench architecture to allow for very simple backfilling of benchmarks, create an admin UI for RubyBench so we can track how stuff is progressing, what is running and where?
+
+**Mentors:** Jon Moss, Prathamesh Sonpatki, Guo Xiang Tan
 
 **Skills:** Ruby, Docker, RoR, Linux
 
