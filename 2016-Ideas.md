@@ -14,7 +14,7 @@ Remember the first time you saw the console and you hit the **TAB** key to trigg
 
 Another idea we can work on is debugging API requests with Web Console. We already can spawn a console anywhere in our Rails application by calling the `console` method. Can we use the browser extensions to display this console for API requests? How would the UI work?
 
-**Mentors:** Genadi Samokovarov
+**Mentors:** [Genadi Samokovarov](https://github.com/gsamokovarov)
 
 **Skills:** Ruby, JavaScript, UX
 
@@ -28,7 +28,7 @@ For this to work, though, we have to lock on threaded web servers, like Puma, be
 
 We would want to be able to compile the templates in advance, so we don't have to lock the threaded servers on every request. This will also reduce the memory usage on forking servers.
 
-**Mentors:** Aaron Patterson
+**Mentors:** [Aaron Patterson](https://github.com/tenderlove)
 
 **Skills:** Ruby, Rack
 
@@ -50,7 +50,7 @@ At the time browser support for JavaScript was a mess so we decided to implement
 
 However, the past five years has given time for the browser vendors to sort out their JavaScript support and with the addition of APIs like `document.querySelector` and `xmlHttpRequest` to recent versions of Internet Explorer the opportunity exists for the UJS behaviors to be implemented in terms of native JavaScript and eliminate the dependency on jQuery. This would help in a small way to reduce the ever increasing page bloat, remove a gem from the Ruby load path and simplify our release process so we could bundle the library with Rails again like we used to bundle Prototype JS.
 
-**Mentors:** Andrew White
+**Mentors:** [Andrew White](https://github.com/pixeltrix)
 
 **Skills:** JavaScript, HTML, an understanding of how HTTP works
 
@@ -73,7 +73,7 @@ site](http://community.rubybench.org) for previous discussions.
 1. Work on improving micro and macro Rails benchmarks 
 1. Improve RubyBench architecture to allow for very simple backfilling of benchmarks, create an admin UI for RubyBench so we can track how stuff is progressing, what is running and where?
 
-**Mentors:** Jon Moss, Prathamesh Sonpatki, Guo Xiang Tan
+**Mentors:** [Jon Moss](https://github.com/maclover7), [Prathamesh Sonpatki](https://github.com/prathamesh-sonpatki), [Guo Xiang Tan](https://github.com/tgxworld).
 
 **Skills:** Ruby, Docker, RoR, Linux
 
