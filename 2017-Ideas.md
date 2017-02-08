@@ -55,6 +55,36 @@ site](http://community.rubybench.org) for previous discussions.
 
 **Skills:** Ruby, Docker, RoR, Linux
 
+## Refactor Rails' Cookie Implementation and Improve Signing with Expiry and Purpose
+
+Rails' Cookie System is due for a refresh. We'd like to be able to expire cookies and give them a purpose. This way cookies won't last forever and trying to use a cookie for something it wasn't meant for will fail. Here's an example of what we'd like to move towards: https://github.com/rails/globalid/blob/master/lib/global_id/signed_global_id.rb.
+
+To better be able to make this integration we need to refactor the cookie internals. Currently it's tough to change the internal cookie format because it's homegrown. It would be great to delegate this problem to the security community by switching to JSON Web Tokens (JWTs) instead. See the [Tokie lib](https://github.com/kaspth/tokie) for inspiration.
+
+Additionally give a rough suggestion of how to make this integration by identifying the current approach's problems and suggestions of how to move forward. The chosen student should also consider upgrade paths. We don't want users to upgrade their applications and find their cookies are unreadable - this is another area where JWTs shine. There's already an example of a legacy cookie format integration in the code.
+
+If there's leftover time we can pick up other low hanging security concerns from [this RailsConf talk](http://confreaks.tv/videos/railsconf2013-rails-insecure-defaults).
+
+**Mentors:** Kasper Timm Hansen
+
+**Skills:** Ruby, HTTP protocols, basic cryptography and some experience with developing Rails applications.
+
+## Improve Rails Testing Ecosystem
+Rails 5 cut down a big part of our test suite matrix by only supporting Ruby 2.2. That sped-up test runs, but we can still make the suite better and faster.
+
+In your proposal give suggestions for how to improve the test suite speed. Areas you can look into include parallelizing the tests, running only tests related to changes as well as general speed improvements.
+
+The goal of the project is to make open source contributions easier. We want [Travis](https://travis-ci.org/) to shorten the time it takes to see if something broke in a new Pull Request.
+
+Example of improvements:
+- https://github.com/rails/rails/pull/16985
+- https://github.com/travis-ci/travis-ci/issues/2801
+- http://tenderlovemaking.com/2015/02/13/predicting-test-failues.html
+
+**Mentors:** Arthur Neves
+
+**Skills:** Ruby, Minitest, Travis-ci
+
 ## Propose Your Own?
 
 If nothing on this list interests you, you can always propose your own. Drop an email to [mailing list](https://groups.google.com/forum/#!forum/rubyonrails-gsoc) with your idea and see if any mentors would be interested in sponsoring your project.
