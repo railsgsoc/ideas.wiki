@@ -6,18 +6,6 @@ You can discuss the ideas posted here in our mailing list [mailing list](https:/
 
 Here's some ideas to get you started:
 
-## Web Console UX
-
-Remember the first time you saw the console and you hit the **TAB** key to trigger autocompletion? Nope, autocompletion it never worked. We can fix that, by introducing autocompletion and focusing on a better user experience for the Web Console as a whole.
-
-[Last year](https://github.com/railsgsoc/ideas/wiki/2015-Ideas#web-console-browser-extensions) we developed a prototype of a Google Chrome browser extension. This year, we make the Google Chrome one production ready and touch on Firefox and Safari support.
-
-Another idea we can work on is debugging API requests with Web Console. We already can spawn a console anywhere in our Rails application by calling the `console` method. Can we use the browser extensions to display this console for API requests? How would the UI work?
-
-**Mentors:** [Genadi Samokovarov](https://github.com/gsamokovarov)
-
-**Skills:** Ruby, JavaScript, UX
-
 ## Eager Load Action View Templates
 
 Currently Rails always lazily compiles your views, so if you have erb or html templates, those don't get turned to Ruby until a request comes in.
