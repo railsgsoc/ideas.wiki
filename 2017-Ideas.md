@@ -32,28 +32,6 @@ We would want to be able to compile the templates in advance, so we don't have t
 
 **Skills:** Ruby, Rack
 
-## Implement UJS using native JavaScript
-
-Back in 2010, when Rails 3.0 one of the key features was for Unobtrusive JavaScript. Up until then you'd have to add event handlers directly on your elements like this:
-
-``` html
-<a href="/" onClick="confirm('Are you sure?');">Cancel</a>
-```
-
-The advent of UJS changed all that - the configuration would be added using the new `data-*` attributes and then a driver would detect the attributes and automatically set everything up. This resulted in markup like this:
-
-``` html
-<a href="/" data-confirm="Are you sure?">Cancel</a>
-```
-
-At the time browser support for JavaScript was a mess so we decided to implement the behavior by building on the top of libraries that smoothed out those inconsistencies. Adapters were written for the Prototype JS library, which had been the standard JS library for Rails up until that point, and for the new standard jQuery. Everyone was happy for a few years but the proliferation of different ways of bundling and installing assets has introduced complications in terms of managing the release process.
-
-However, the past five years has given time for the browser vendors to sort out their JavaScript support and with the addition of APIs like `document.querySelector` and `xmlHttpRequest` to recent versions of Internet Explorer the opportunity exists for the UJS behaviors to be implemented in terms of native JavaScript and eliminate the dependency on jQuery. This would help in a small way to reduce the ever increasing page bloat, remove a gem from the Ruby load path and simplify our release process so we could bundle the library with Rails again like we used to bundle Prototype JS.
-
-**Mentors:** [Andrew White](https://github.com/pixeltrix)
-
-**Skills:** JavaScript, HTML, an understanding of how HTTP works
-
 ## Long Running Ruby and Rails Benchmarks
 
 We would like to have a long running Ruby and Rails set of benchmarks. For a very long time Python has had the [PyPy Speed Center](http://speed.pypy.org/) and recently golang has added its own [Go Performance Dashboard](http://goperfd.appspot.com/perf).
