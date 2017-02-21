@@ -58,18 +58,22 @@ If there's leftover time we can pick up other low hanging security concerns from
 **Skills:** Ruby, HTTP protocols, basic cryptography and some experience with developing Rails applications.
 
 ## Improve Rails Testing Ecosystem
-Rails 5 cut down a big part of our test suite matrix by only supporting Ruby 2.2. That sped-up test runs, but we can still make the suite better and faster.
+
+Rails 5 cuts down a big part of our test suite matrix by only supporting Ruby 2.2, 2.3 and 2.4. That sped-up test runs, but we can still make the suite better and faster.
 
 In your proposal give suggestions for how to improve the test suite speed. Areas you can look into include parallelizing the tests, running only tests related to changes as well as general speed improvements.
 
-The goal of the project is to make open source contributions easier. We want [Travis](https://travis-ci.org/) to shorten the time it takes to see if something broke in a new Pull Request.
+The goal of the project is to make open source contributions easier. We want Travis to shorten the time it takes to see if something broke in a new Pull Request.
+
+A first step at this has been done during the Google Summer of Code 2015 through the [ttnt](https://github.com/Genki-S/ttnt) project but this never got integrated into Rails' repository. Your proposal could include ideas to ease integration and use of this tool. 
 
 Example of improvements:
-- https://github.com/rails/rails/pull/16985
-- https://github.com/travis-ci/travis-ci/issues/2801
-- http://tenderlovemaking.com/2015/02/13/predicting-test-failues.html
 
-**Mentors:** [Arthur Neves](https://github.com/arthurnn)
+* https://github.com/rails/rails/pull/16985
+* https://github.com/travis-ci/travis-ci/issues/2801
+* http://tenderlovemaking.com/2015/02/13/predicting-test-failues.html
+
+Mentors: [Robin Dupret](https://github.com/robin850)
 
 **Skills:** Ruby, Minitest, Travis-ci
 
