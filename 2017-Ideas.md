@@ -53,7 +53,7 @@ Additionally give a rough suggestion of how to make this integration by identify
 
 If there's leftover time we can pick up other low hanging security concerns from [this RailsConf talk](http://confreaks.tv/videos/railsconf2013-rails-insecure-defaults).
 
-**Mentors:** Kasper Timm Hansen
+**Mentors:** [Kasper Timm Hansen](https://github.com/kaspth)
 
 **Skills:** Ruby, HTTP protocols, basic cryptography and some experience with developing Rails applications.
 
@@ -69,7 +69,7 @@ Example of improvements:
 - https://github.com/travis-ci/travis-ci/issues/2801
 - http://tenderlovemaking.com/2015/02/13/predicting-test-failues.html
 
-**Mentors:** Arthur Neves
+**Mentors:** [Arthur Neves](https://github.com/arthurnn)
 
 **Skills:** Ruby, Minitest, Travis-ci
 
