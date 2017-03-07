@@ -50,7 +50,7 @@ To better be able to make this integration we need to refactor the cookie intern
 
 https://github.com/rails/rails/pull/28132 lays the foundation for AEAD cookies that allows us to add purpose and expiry.
 
-This project should also focus on backwardscompatibility, no apps should upgrade and find their cookies are unreadable. There's already an example of a legacy cookie format integration in the code.
+This project should also focus on backwards compatibility, no apps should upgrade and find their cookies are unreadable. There's already an example of a legacy cookie format integration in the code.
 
 If there's leftover time we can pick up other low hanging security concerns from [this RailsConf talk](http://confreaks.tv/videos/railsconf2013-rails-insecure-defaults).
 
