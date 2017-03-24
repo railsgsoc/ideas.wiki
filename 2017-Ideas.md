@@ -39,7 +39,7 @@ site](http://community.rubybench.org) for previous discussions.
 1. Work on improving micro and macro Rails benchmarks 
 1. Improve RubyBench architecture to allow for very simple backfilling of benchmarks, create an admin UI for RubyBench so we can track how stuff is progressing, what is running and where?
 
-**Mentors:** [Jon Moss](https://github.com/maclover7), [Prathamesh Sonpatki](https://github.com/prathamesh-sonpatki), [Guo Xiang Tan](https://github.com/tgxworld).
+**Mentors:** [Jon Moss](https://github.com/maclover7), [Prathamesh Sonpatki](https://github.com/prathamesh-sonpatki).
 
 **Skills:** Ruby, Docker, RoR, Linux
 
