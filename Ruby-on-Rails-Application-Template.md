@@ -5,12 +5,12 @@ Applications must be made in text format - you may use GitHub flavored Markdown.
 * Your Name: {required}
 * Email Address: {required}
 * GitHub Username: {required}
+* College/University: {required}
+* Subject/Major: {required}
 * Twitter Username: {optional}
 * IM Address: {optional}
 * IRC Nickname: {optional}
 * Webpage/Blog: {optional}
-* College/University: {required}
-* Subject/Major: {required}
 
 ## Project
 
@@ -74,7 +74,7 @@ Applications must be made in text format - you may use GitHub flavored Markdown.
 
 {Your response}
 
-### Have you applied for any other 2015 Summer of Code projects? If yes, which ones?
+### Have you applied for any other 2018 Summer of Code projects? If yes, which ones?
 
 {Your response}
 
