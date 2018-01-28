@@ -14,9 +14,9 @@ We would love to introduce a new Rack middleware that would add the different HT
 
 ## Modernizing Error Pages
 
-The Rails website and welcome page got a welcome for the Rails 5 release. However, the current design of error pages don't follow this new style. We would love to make styling a bit more consistent.
+The Rails website and welcome page got a welcome redesign for the Rails 5 release. However, the current design of error pages doesn't follow this new style. We would love to make styling a bit more consistent.
 
-Moreover, some pages display errors that require action from the user like when the migrations are pending. It would be interesting to propose a way for the user to handle certain error pages. Your project can also integrate with the [Web-console](https://github.com/rails/web-console) project to eventually improve the user experience.
+Moreover, some pages display errors that require action from the user like when the migrations are pending. It would be interesting to propose a way for the user to act on those errors straight from the error page. The project can introduce the concept of actionable errors and how to implement and integrate them with the new error pages. Your project can also integrate with the [Web Console](https://github.com/rails/web-console) gem to remix the style of the console, so it fits with the whole redesign.
 
 **Skills:** Ruby, Rack, JavaScript
 
