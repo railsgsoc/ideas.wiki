@@ -22,7 +22,9 @@ Moreover, some pages display errors that require action from the user like when 
 
 ## Proactive Rails Update Helper
 
-*Description*
+Every Rails update carries a lot of changes and it may be hard to keep track of them if you don't follow our tracker or newsletter. We would love to power-up a bit of statistical analysis and run through users applications suggesting using the new patterns or updated functionality with examples straight from the user's code.
+
+Your proposal can include output examples and snippets of the potential API used to define new patterns, etc.
 
 **Skills:** Ruby
 
