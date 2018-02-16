@@ -28,22 +28,6 @@ Your proposal can include output examples and snippets of the potential API used
 
 **Skills:** Ruby
 
-## Eager Load Action View Templates
-
-Currently Rails always lazily compiles your views, so if you have ERB or HTML templates, those don't get turned to Ruby until a request comes in.
-
-When a request comes in, we look for a template to be rendered and then we look to see whether or not a template has been turned into Ruby. If a template isn't compiled, we compile it on the spot. If it is, we cache it and get it from the cache on subsequent requests.
-
-For this to work, though, we have to lock on threaded web servers, like Puma, because it may lead to a race condition. This is also a problem for forking servers, like Unicorn, because we're wasting memory. 
-
-We would want to be able to compile the templates in advance, so we don't have to lock the threaded servers on every request. This will also reduce the memory usage on forking servers.
-
-Interesting resources:
-
-* [RailsConf 2015 - Keynote: Aaron Patterson](https://youtu.be/B3gYklsN9uc?t=14m43s)
-
-**Skills:** Ruby, Rack
-
 ## Improve Rails Testing Ecosystem
 
 Rails 6 will certainly only support Ruby 2.4 and up. This means that, this will cut down a big part of our test suite matrix. That speeds-up test runs, but we can still make the suite better and faster.
