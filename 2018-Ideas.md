@@ -28,6 +28,21 @@ Your proposal can include output examples and snippets of the potential API used
 
 **Skills:** Ruby
 
+## Long Running Ruby and Rails Benchmarks
+
+During previous Google Summer of Code, we have already launched and improved [RubyBench.org](http://rubybench.org) but we need more time to polish and refine it. We would like a student to work again on this project. Here are some features that you can include in your proposal: 
+
+1. Allow certain members to run "git bisect" like operation for a custom benchmark script
+2. Improve our reports with the whole community. For example, we could automatically detect performance regressions in our Rails benchmarks and report back to the Rails team
+3. Work on improving micro and macro Rails benchmarks
+
+Read [Sam Saffron's blog post](http://samsaffron.com/archive/2013/12/11/call-to-action-long-running-ruby-benchmark) and vist [RubyBench community
+site](http://community.rubybench.org) for previous discussions.
+
+**Mentors:** [Guo Xiang Tan](https://github.com/tgxworld)
+
+**Skills:** Ruby, Docker, Rails, Linux
+
 ## Improve Rails Testing Ecosystem
 
 Rails 6 will certainly only support Ruby 2.4 and up. This means that, this will cut down a big part of our test suite matrix. That speeds-up test runs, but we can still make the suite better and faster.
