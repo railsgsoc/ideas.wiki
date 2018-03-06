@@ -36,10 +36,14 @@ During previous Google Summer of Code, we have already launched and improved [Ru
 2. Improve our reports with the whole community. For example, we could automatically detect performance regressions in our Rails benchmarks and report back to the Rails team
 3. Work on improving micro and macro Rails benchmarks
 
+Another part of this project will consist in reducing memory usage of Rails. Rails 6.0 will depend on Ruby 2.4 and up, this introduces new techniques for reducing memory usage per: https://samsaffron.com/archive/2018/02/16/reducing-string-duplication-in-ruby. Perform deep analysis of all hot paths in Rails and apply memory minimization techniques using https://github.com/SamSaffron/memory_profiler . 
+
+This project may extend beyond Rails, looking at Bundler, Ruby and RubyGems as well. 
+
 Read [Sam Saffron's blog post](http://samsaffron.com/archive/2013/12/11/call-to-action-long-running-ruby-benchmark) and vist [RubyBench community
 site](http://community.rubybench.org) for previous discussions.
 
-**Mentors:** [Guo Xiang Tan](https://github.com/tgxworld)
+**Mentors:** [Guo Xiang Tan](https://github.com/tgxworld), [Noah Gibbs](https://github.com/noahgibbs)
 
 **Skills:** Ruby, Docker, Rails, Linux
 
