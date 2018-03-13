@@ -10,6 +10,8 @@ The W3C proposes a new specification called [Server Timing](https://w3c.github.i
 
 We would love to introduce a new Rack middleware that would add the different HTTP headers needed to bring this API to Rails applications. Your proposal can include the metrics you would find interesting to communicate and eventual settings that could be customized by the user.
 
+**Mentors:** [Genadi Samokovarov](https://github.com/gsamokovarov)
+
 **Skills:** Ruby, Rack
 
 ## Modernizing Error Pages
