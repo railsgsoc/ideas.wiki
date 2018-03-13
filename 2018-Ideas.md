@@ -10,7 +10,7 @@ The W3C proposes a new specification called [Server Timing](https://w3c.github.i
 
 We would love to introduce a new Rack middleware that would add the different HTTP headers needed to bring this API to Rails applications. Your proposal can include the metrics you would find interesting to communicate and eventual settings that could be customized by the user.
 
-**Mentors:** [Genadi Samokovarov](https://github.com/gsamokovarov)
+**Mentors:** [Genadi Samokovarov](https://github.com/gsamokovarov), [Guillermo Iguaran](https://github.com/guilleiguaran)
 
 **Skills:** Ruby, Rack
 
@@ -20,7 +20,7 @@ The Rails website and welcome page got a welcome redesign for the Rails 5 releas
 
 Moreover, some pages display errors that require action from the user like when the migrations are pending. It would be interesting to propose a way for the user to act on those errors straight from the error page. The project can introduce the concept of actionable errors and how to implement and integrate them with the new error pages. Your project can also integrate with the [Web Console](https://github.com/rails/web-console) gem to remix the style of the console, so it fits with the whole redesign.
 
-**Mentors:** [Genadi Samokovarov](https://github.com/gsamokovarov)
+**Mentors:** [Genadi Samokovarov](https://github.com/gsamokovarov), [Guillermo Iguaran](https://github.com/guilleiguaran)
 
 **Skills:** Ruby, Rack, JavaScript
 
