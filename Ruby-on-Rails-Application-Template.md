@@ -1,4 +1,3 @@
-Applications must be made in text format - you may use GitHub flavored Markdown.
 
 ## Contact information
 
