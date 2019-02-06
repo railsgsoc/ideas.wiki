@@ -14,6 +14,14 @@ We would love to introduce a new Rack middleware that would add the different HT
 
 **Skills:** Ruby, Rack
 
+## Action Function
+
+Get Rails running on [AWS Lambda](https://aws.amazon.com/lambda).
+
+**Mentors:** [Genadi Samokovarov](https://github.com/gsamokovarov), [Guillermo Iguaran](https://github.com/guilleiguaran)
+
+**Skills:** Ruby, Rack
+
 ## Propose Your Own?
 
 If nothing on this list interests you, you can always propose your own. Drop an email to the [mailing list](https://groups.google.com/forum/#!forum/rubyonrails-gsoc) with your idea and see if any mentors would be interested in sponsoring your project.
