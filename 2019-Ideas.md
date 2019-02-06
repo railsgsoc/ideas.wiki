@@ -16,7 +16,7 @@ We would love to introduce a new Rack middleware that would add the different HT
 
 ## Action Function
 
-Get Rails running on [AWS Lambda](https://aws.amazon.com/lambda).
+Now that [AWS Lambda supports Ruby](https://aws.amazon.com/about-aws/whats-new/2018/11/aws-lambda-supports-ruby/), we may get Rails running on [AWS Lambda](https://aws.amazon.com/lambda).
 
 **Mentors:** [Genadi Samokovarov](https://github.com/gsamokovarov), [Guillermo Iguaran](https://github.com/guilleiguaran)
 
