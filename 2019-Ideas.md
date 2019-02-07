@@ -14,6 +14,10 @@ We would love to introduce a new Rack middleware that would add the different HT
 
 **Skills:** Ruby, Rack
 
+## Bootsnap on JRuby
+
+##  Incrementally making JRuby ActiveRecord better
+
 ## Action Function
 
 Now that [AWS Lambda supports Ruby](https://aws.amazon.com/about-aws/whats-new/2018/11/aws-lambda-supports-ruby/), we may get Rails running on [AWS Lambda](https://aws.amazon.com/lambda).
