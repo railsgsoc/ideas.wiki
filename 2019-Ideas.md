@@ -16,7 +16,7 @@ We would love to introduce a new Rack middleware that would add the different HT
 
 ## Bootsnap on JRuby
 
-##  Incrementally making JRuby ActiveRecord better
+## Improvements for ActiveRecord on JRuby
 
 ## Action Function
 
